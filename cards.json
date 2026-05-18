@@ -34216,5 +34216,83 @@
     "is_full_art": false,
     "is_alternative": false,
     "categories": []
+  },
+  {
+    "folio": "1LRM-001",
+    "name": "Adendei",
+    "set": "1LRM",
+    "type": "Carta de Lore",
+    "subtype": "Glosario",
+    "energy": "—",
+    "damage": 0,
+    "rests": 0,
+    "effect_type": "—",
+    "effect_text": "—",
+    "image": "images/1LRM-001.webp",
+    "artist": "",
+    "rarity_variants": [],
+    "rarity": "Comun",
+    "cost_text": "",
+    "lore_text": "Emanados del Árbol Sagrado y en las diversas formas del reino animal, esta raza se encarga de custodiar la vida y su balance. Bebedores de la luz lunar, de la cual alimentan su emoción y comensales de los rayos solares que nutren su mente. A esta raza le fue regalado el dominio de algunos de los siete tipos de energías que existen y solo una gran ley limita sus tareas: no pueden interferir en aquellas razas que, con su consciencia, labran su propio destino.",
+    "species": "",
+    "subtypes": [
+      "Glosario"
+    ],
+    "artists": [],
+    "is_full_art": false,
+    "is_alternative": false,
+    "categories": []
+  },
+  {
+    "folio": "1LRM-002",
+    "name": "Ixim",
+    "set": "1LRM",
+    "type": "Carta de Lore",
+    "subtype": "Glosario",
+    "energy": "—",
+    "damage": 0,
+    "rests": 0,
+    "effect_type": "—",
+    "effect_text": "—",
+    "image": "images/1LRM-002.webp",
+    "artist": "",
+    "rarity_variants": [],
+    "rarity": "Comun",
+    "cost_text": "",
+    "lore_text": "Estudiados y catalogados por el Adendei \"Ermitaño\", estos seres se dividen en: Yaxis, aquellos que se materializaron en plantas y Kuxum, aquellos con propiedades del reino Fungi. Según los escritos de este Adendei, los Ixim solo pueden responder a estímulos externos y cuentan con una suerte de emoción. Son controlados por mano y mente de los Adendei más sabios, quienes pueden invocarlos y dirigirlos a voluntad.",
+    "species": "",
+    "subtypes": [
+      "Glosario"
+    ],
+    "artists": [],
+    "is_full_art": false,
+    "is_alternative": false,
+    "categories": []
+  },
+  {
+    "folio": "1LRM-003",
+    "name": "Rot",
+    "set": "1LRM",
+    "type": "Carta de Lore",
+    "subtype": "Glosario",
+    "energy": "—",
+    "damage": 0,
+    "rests": 0,
+    "effect_type": "—",
+    "effect_text": "—",
+    "image": "images/1LRM-003.webp",
+    "artist": "",
+    "rarity_variants": [],
+    "rarity": "Comun",
+    "cost_text": "",
+    "lore_text": "Son los más antiguos pobladores del mundo y están constituidos por los diferentes minerales que yacen en las profundidades de la corteza terrestre. No poseen conciencia ni rasgos emocionales, pero hace millones de años, los Rot se movían con gran lentitud, cuando aún se encontraban despiertos... Fue durante una de las antiguas eras, que los Rot cayeron dormidos y durante su sueño, sus formas fueron moldeadas por mano de los Ravas. \"El Ermitaño\" las subdividió en: Kak, moldeadas por Hori e Ik a las esculpidas por Nozi y Nok, aunque existe otra clase mucho más rara, los Lox.",
+    "species": "",
+    "subtypes": [
+      "Glosario"
+    ],
+    "artists": [],
+    "is_full_art": false,
+    "is_alternative": false,
+    "categories": []
   }
 ]
