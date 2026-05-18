@@ -11185,7 +11185,7 @@
     "effect_text": "Si el Protector equipado es vinculado, se cura 2 ptos. Solo puedes equipar esta carta a un Protector.",
     "image": "images/KPRF-0002.webp",
     "artist": "Chosen_Juan",
-    "rarity": "Super Rara",
+    "rarity": "Comun",
     "rarity_variants": [],
     "cost_text": "",
     "lore_text": "",
@@ -11195,7 +11195,9 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "categories": [
+      "Conmemorativa"
+    ]
   },
   {
     "folio": "KPRF-0003",
@@ -11236,7 +11238,7 @@
     "artist": "Aureo Oliva",
     "set": "KPRC",
     "subtype": "",
-    "rarity": "Super Rara",
+    "rarity": "Comun",
     "rarity_variants": [],
     "image": "images/CONJ-KPRF-004.webp",
     "cost_text": "",
@@ -11247,7 +11249,9 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "categories": [
+      "Conmemorativa"
+    ]
   },
   {
     "folio": "KSPC-001",
@@ -11272,8 +11276,10 @@
       "Patty Etc"
     ],
     "is_full_art": false,
-    "is_alternative": false,
-    "categories": []
+    "is_alternative": true,
+    "categories": [
+      "Conmemorativa"
+    ]
   },
   {
     "folio": "LGRO-001",
@@ -14889,7 +14895,9 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "PASE-006",
