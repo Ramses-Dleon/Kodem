@@ -11170,7 +11170,9 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "KPRF-0002",
@@ -11185,7 +11187,7 @@
     "effect_text": "Si el Protector equipado es vinculado, se cura 2 ptos. Solo puedes equipar esta carta a un Protector.",
     "image": "images/KPRF-0002.webp",
     "artist": "Chosen_Juan",
-    "rarity": "Comun",
+    "rarity": "Super Rara",
     "rarity_variants": [],
     "cost_text": "",
     "lore_text": "",
@@ -11238,7 +11240,7 @@
     "artist": "Aureo Oliva",
     "set": "KPRC",
     "subtype": "",
-    "rarity": "Comun",
+    "rarity": "Super Rara",
     "rarity_variants": [],
     "image": "images/CONJ-KPRF-004.webp",
     "cost_text": "",
