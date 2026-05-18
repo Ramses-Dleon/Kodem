@@ -2,7 +2,7 @@
   {
     "folio": "009/066",
     "name": "Nok, Frio Magno",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "energy": "Gelida",
     "damage": 0,
@@ -22,14 +22,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Beta"
-    ]
+    "subset": "Beta"
   },
   {
     "folio": "ANIV-001",
     "name": "Xilan, Tercer Aniversario",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Huumica",
     "damage": 2,
@@ -49,14 +47,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "BETA-001",
     "name": "Ariam, Dualidad",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 4,
@@ -76,14 +72,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Beta"
-    ]
+    "subset": "Beta"
   },
   {
     "folio": "CAMP-0001",
     "name": "Kumba, Despertar",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -103,14 +97,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0002",
     "name": "Zotz, Aislamiento",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Huumica",
@@ -130,14 +122,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0003",
     "name": "Xilan, Calma",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Huumica",
@@ -158,14 +148,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0004",
     "name": "Enis, Coma",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Gelida",
@@ -185,14 +173,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0005",
     "name": "Zenam, Veneno Siseante",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Chaaktica",
@@ -212,14 +198,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0006",
     "name": "Hierro",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rot",
     "subtype": "",
     "energy": "",
@@ -239,14 +223,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0007UV",
     "name": "Virste, Reseteo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Atlica",
@@ -269,14 +251,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0008UV",
     "name": "Dagg, Estrella del Abismo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Feral",
@@ -299,14 +279,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0009UV",
     "name": "Therz, Invocacion",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Demotica",
@@ -329,14 +307,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0010UV",
     "name": "Zaykan, Emboscada",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -356,14 +332,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0011UV",
     "name": "Draxes, Instinto Draconiano",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Pirica",
@@ -386,14 +360,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0012UV",
     "name": "Rasvel, ¡Congelado!",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Gelida",
@@ -416,14 +388,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0013UV",
     "name": "Zilit, Luz Liquida",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Huumica",
@@ -446,14 +416,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0014UV",
     "name": "Xilan, Poder del Arbol Sagrado",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Catrín",
     "energy": "Huumica",
@@ -476,14 +444,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0015UV",
     "name": "Zaykan, Retorno del Ermitaño",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -503,14 +469,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0016UV",
     "name": "Ariam, Carga Pirica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -530,14 +494,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0017UV",
     "name": "Ryptor, Jugada Veloz",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Chaaktica",
@@ -560,14 +522,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0018UV",
     "name": "Ozet, Amante Lunar",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -587,14 +547,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0019",
     "name": "Nozi, Deidad Atlica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Atlica",
@@ -614,14 +572,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0020",
     "name": "Hori, Deidad Pirica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Pirica",
@@ -641,14 +597,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0021",
     "name": "Nok, Deidad Gelida",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Gelida",
@@ -668,14 +622,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0022",
     "name": "Hogg, Deidad Litica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Litica",
@@ -695,14 +647,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0023",
     "name": "Muz, Deidad Huumica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Huumica",
@@ -722,14 +672,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0024",
     "name": "Retis, Superficie",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Litica",
@@ -752,14 +700,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0025",
     "name": "El Gran Cataclismo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "subtype": "",
     "energy": "",
@@ -779,14 +725,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CAMP-0026",
     "name": "Makua, Halcon Marino",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -806,14 +750,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Ganador"
-    ]
+    "subset": "Ganador"
   },
   {
     "folio": "CDC-001",
     "name": "Zaykan, Bosque Sombrio",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Litica",
     "damage": 1,
@@ -833,9 +775,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "CMFT-001",
@@ -997,10 +937,7 @@
       "Reyif"
     ],
     "is_full_art": false,
-    "is_alternative": false,
-    "categories": [
-      "Custom"
-    ]
+    "is_alternative": false
   },
   {
     "folio": "CUSTOM-005",
@@ -1027,10 +964,7 @@
       "Alan Mac"
     ],
     "is_full_art": false,
-    "is_alternative": false,
-    "categories": [
-      "Custom"
-    ]
+    "is_alternative": false
   },
   {
     "folio": "CUSTOM-005-SR",
@@ -1054,10 +988,7 @@
       "Rubi Magenta"
     ],
     "is_full_art": false,
-    "is_alternative": false,
-    "categories": [
-      "Custom"
-    ]
+    "is_alternative": false
   },
   {
     "folio": "CUSTOM-006",
@@ -1081,10 +1012,7 @@
       "Kakomitl09"
     ],
     "is_full_art": false,
-    "is_alternative": false,
-    "categories": [
-      "Custom"
-    ]
+    "is_alternative": false
   },
   {
     "folio": "CUSTOM-008",
@@ -1108,10 +1036,7 @@
       "Mariana Najera"
     ],
     "is_full_art": false,
-    "is_alternative": false,
-    "categories": [
-      "Custom"
-    ]
+    "is_alternative": false
   },
   {
     "folio": "CUSTOM-008-SR",
@@ -1135,15 +1060,12 @@
       "Mariana Najera"
     ],
     "is_full_art": true,
-    "is_alternative": false,
-    "categories": [
-      "Custom"
-    ]
+    "is_alternative": false
   },
   {
     "folio": "DMRTS-2022-01",
     "name": "Ariam, Balance",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 0,
@@ -1163,14 +1085,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "DMUE-001",
     "name": "Mizthe, Dia de Muertos",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -1190,9 +1110,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "DOOC-001",
@@ -2150,7 +2068,7 @@
   {
     "folio": "Demo-001",
     "name": "Mizthe, Cruce",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Feral",
     "damage": 1,
@@ -2173,12 +2091,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPN-001",
     "name": "Expulsion de Energia I.C.A.R.O.",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rot",
     "energy": "",
     "damage": 0,
@@ -2198,12 +2116,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPN-002",
     "name": "Ozet, Amante Lunar",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 2,
@@ -2223,14 +2141,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPN-003",
     "name": "Abisales, Control",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Chaaktica",
     "damage": 1,
@@ -2253,12 +2169,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPO-0001",
     "name": "Ilith, Fuego Primo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Kósmico",
     "energy": "Pirica",
@@ -2282,14 +2198,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPO-0002",
     "name": "Xilan, Sacrificio",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Catrín",
     "energy": "Huumica",
@@ -2312,14 +2226,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPO-0003",
     "name": "Kuhna, Resguardo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Huumica",
@@ -2339,14 +2251,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPO-0004",
     "name": "Nozi, Corona Marina",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Atlica",
@@ -2366,14 +2276,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPO-0005",
     "name": "Nok, Frio Magno",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Gelida",
@@ -2393,14 +2301,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPO-0006",
     "name": "Hori, Huella de Magma",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Pirica",
@@ -2420,14 +2326,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPO-0008",
     "name": "Zaykan, Bosque Sombrio",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -2447,14 +2351,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "EXPO-0009",
     "name": "Ariam, Alianza",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -2474,9 +2376,7 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "FAFT-001",
@@ -6254,7 +6154,7 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Si esta carta ataca, cura 1 punto a una carta aliada.",
     "artist": "Mike.rev_art",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Comun",
     "rarity_variants": [],
@@ -6267,9 +6167,7 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Comic"
-    ]
+    "subset": "Comic"
   },
   {
     "folio": "IDRMA-001",
@@ -7980,7 +7878,7 @@
   {
     "folio": "IKMR-001",
     "name": "Aki, Venas de Lava",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 2,
@@ -8000,14 +7898,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "IKMR-001SR",
     "name": "Aki, Lava Veins",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 2,
@@ -8027,14 +7923,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "IKRW-001",
     "name": "Jane, Maniobra",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "energy": "",
     "damage": 0,
@@ -8054,14 +7948,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "IKRW-001SR",
     "name": "Jane, Maniobra",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "energy": "",
     "damage": 0,
@@ -8081,14 +7973,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "INMX-001",
     "name": "Kopit y Jokokan, Libertad",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Gelida-Litica",
     "damage": 2,
@@ -8108,14 +7998,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "INMX-002",
     "name": "El Estabilizador",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "energy": "",
     "damage": 0,
@@ -8135,9 +8023,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "IOSC-001",
@@ -8149,7 +8035,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Esta carta no puede ser atacada por la carta frente a ella.",
     "artist": "Edgardo Bautista",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Comun",
     "rarity_variants": [],
@@ -8162,14 +8048,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Comic"
-    ]
+    "subset": "Comic"
   },
   {
     "folio": "ISPMR-001",
     "name": "Terna Tiniebla",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Equino",
     "energy": "Feral",
@@ -8192,14 +8076,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-002",
     "name": "Yakerr, Encuentro",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -8219,14 +8101,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-003",
     "name": "La Cuspide",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "subtype": "",
     "energy": "",
@@ -8246,14 +8126,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-004",
     "name": "Jokokan, Guardian de la Corteza",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Guardián",
     "energy": "Litica",
@@ -8276,14 +8154,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-005",
     "name": "Kopit, Guardian de la Corteza",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Guardián",
     "energy": "Gelida",
@@ -8306,14 +8182,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-006",
     "name": "Sol y Luna",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "subtype": "",
     "energy": "",
@@ -8333,9 +8207,7 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-007",
@@ -8347,7 +8219,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Esta carta no puede ser atacada por la carta frente a ella.",
     "artist": "Edgardo Bautista",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -8360,14 +8232,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-008",
     "name": "Mizthe, Ancestral",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Guardián",
     "energy": "Feral",
@@ -8390,9 +8260,7 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-009",
@@ -8404,7 +8272,7 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Si esta carta ataca, cura 1 punto a una carta aliada.",
     "artist": "cripticus",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -8417,14 +8285,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-010",
     "name": "Zaykan, Citadel",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -8444,14 +8310,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-011",
     "name": "Zenam, Vigilancia",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Chaaktica",
@@ -8471,14 +8335,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-012",
     "name": "Karus, Pinchazo Doble",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Chaaktica",
@@ -8498,14 +8360,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-013",
     "name": "Templo Yokoa",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "subtype": "",
     "energy": "",
@@ -8525,14 +8385,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-014",
     "name": "Aki, Venas de Lava",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -8552,9 +8410,7 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-015",
@@ -8566,7 +8422,7 @@
     "effect_type": "Activa",
     "effect_text": "Activa: La carta equipada daña 1 punto adicional a un Adendei rival.",
     "artist": "Edgardo Bautista",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -8579,14 +8435,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-016",
     "name": "Boras, Poder Kosmico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Kósmico",
     "energy": "Gelida",
@@ -8609,9 +8463,7 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-017",
@@ -8623,7 +8475,7 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Si esta carta ataca, cura 1 punto a una carta aliada.",
     "artist": "cripticus",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -8636,9 +8488,7 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-018",
@@ -8650,7 +8500,7 @@
     "effect_type": "Activa-Rápida",
     "effect_text": "Activa Rapida: Si esta carta es atacada, abisma al Adendei atacante.",
     "artist": "AbuShield",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "Abisal",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -8666,9 +8516,7 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-019",
@@ -8680,7 +8528,7 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Cambia esta carta por la carta rival frente a ella.",
     "artist": "Chosen_Juan",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -8693,9 +8541,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ISPMR-020",
@@ -8707,7 +8553,7 @@
     "effect_type": "Costo",
     "effect_text": "",
     "artist": "cripticus",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -8720,14 +8566,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KDMOLE-01-2022",
     "name": "Ilith, Fuego Primo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 1,
@@ -8751,12 +8595,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KEXC-001",
     "name": "Zaren, El Inicio del Viaje",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "energy": "",
     "damage": 0,
@@ -8776,14 +8620,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Beta"
-    ]
+    "subset": "Beta"
   },
   {
     "folio": "KPRC-001",
     "name": "Cretus, Portadora de Estrellas",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rot",
     "subtype": "",
     "energy": "",
@@ -8803,14 +8645,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-002",
     "name": "Zaykan, Retorno del Ermitaño",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -8830,14 +8670,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-003",
     "name": "Zaren, Primer Paso",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "subtype": "",
     "energy": "",
@@ -8857,14 +8695,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-004",
     "name": "Petalos de Fuego",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "",
     "energy": "",
@@ -8884,14 +8720,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-005",
     "name": "Zaykan, Emboscada",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -8911,14 +8745,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-006",
     "name": "Ozom, Ejercito",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -8938,14 +8770,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-007",
     "name": "Yakerr, Trote Chaaktico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Chaaktica",
@@ -8965,14 +8795,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-008",
     "name": "Huehue, Maestro Lupino",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Huumica",
@@ -8992,12 +8820,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-009",
     "name": "Tekei, Responsabilidad",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Huumica",
@@ -9017,14 +8845,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-010",
     "name": "Kephir, Lanzallamas",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -9044,12 +8870,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-011",
     "name": "Kiivi, Vibracion",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Huumica",
@@ -9069,14 +8895,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-012",
     "name": "Dragel, Tormenta",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Chaaktica",
@@ -9100,14 +8924,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-013",
     "name": "Recipiente de Vida",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "",
     "energy": "",
@@ -9127,14 +8949,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-014",
     "name": "Therz, Lagarto Guadaña",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Demotica",
@@ -9157,12 +8977,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-015",
     "name": "Zilit, Dorso de Vida",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Huumica",
@@ -9185,14 +9005,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-016",
     "name": "Zaykan, Aniversario",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -9212,14 +9030,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-017",
     "name": "Kap, Lluvia de Ranas",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -9239,12 +9055,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-018",
     "name": "Zaykan, Cambio de Energia",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -9264,14 +9080,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-019",
     "name": "Zaren, Union",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "subtype": "",
     "energy": "",
@@ -9291,14 +9105,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-020",
     "name": "Jane Dalgood, Capitana",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "subtype": "",
     "energy": "",
@@ -9318,14 +9130,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-021",
     "name": "Nok, Frio Magno",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Gelida",
@@ -9345,14 +9155,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-022",
     "name": "Hori, Huella de Magma",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Pirica",
@@ -9372,14 +9180,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-023",
     "name": "Nozi, Corona Marina",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Atlica",
@@ -9399,14 +9205,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-024",
     "name": "Flora Filosofal",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "",
     "energy": "",
@@ -9426,14 +9230,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-025",
     "name": "Terapia Botanica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "",
     "energy": "",
@@ -9453,12 +9255,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-026",
     "name": "Selva Abductiva",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "",
     "energy": "",
@@ -9478,12 +9280,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-027",
     "name": "Cementerio de Dinosaurios",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "subtype": "",
     "energy": "",
@@ -9503,14 +9305,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-028",
     "name": "Zagal, Devorador de Inmundicia",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -9531,12 +9331,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-029",
     "name": "Nirge, Los Floridos",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "subtype": "",
     "energy": "",
@@ -9556,12 +9356,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-030",
     "name": "Nirge, Los Ocultos",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "subtype": "",
     "energy": "",
@@ -9581,14 +9381,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-031",
     "name": "Daku, Mandibula Toxica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Chaaktica",
@@ -9611,14 +9409,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-032",
     "name": "Nozi, Deidad Atlica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "subtype": "",
     "energy": "Atlica",
@@ -9638,14 +9434,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-033",
     "name": "Retis, Nado Prehistorico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Atlica-Litica",
@@ -9668,14 +9462,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-034",
     "name": "Rasvel, Bestiario",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Gelida",
@@ -9698,12 +9490,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-035",
     "name": "Turix vs Chapalab, Enfrentamiento Insectoide",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Feral-Gelida",
@@ -9726,12 +9518,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-036",
     "name": "Morx, Redireccion Vital",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Atlica",
@@ -9754,12 +9546,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-037",
     "name": "Nepthis, Rey Coral",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -9779,14 +9571,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-038",
     "name": "Guantelete I.C.A.R.O.",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rot",
     "subtype": "",
     "energy": "",
@@ -9806,14 +9596,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-039",
     "name": "Makua, Venganza Abisal",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -9833,14 +9621,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-040",
     "name": "Tzun, Mensajero Celestial",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Chaaktica",
@@ -9860,14 +9646,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-041",
     "name": "Sol y Luna",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "subtype": "",
     "energy": "",
@@ -9887,14 +9671,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-042",
     "name": "Ulmor, Ataque Fugaz",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -9914,14 +9696,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-043",
     "name": "Karyn, Estrategia",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "subtype": "",
     "energy": "",
@@ -9941,14 +9721,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-044",
     "name": "Yogg, Oscuridad",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Abisal",
     "energy": "Atlica",
@@ -9971,14 +9749,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-045",
     "name": "Shugg, Fuga",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Abisal",
     "energy": "Feral",
@@ -10001,14 +9777,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-047",
     "name": "Hypex, Atardecer",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Huumica-Litica",
@@ -10031,14 +9805,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRC-048",
     "name": "Draxes, Rugido de Poder",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Pirica",
@@ -10063,14 +9835,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRC-048S",
     "name": "Draxes, Rugido de Poder",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Pirica",
@@ -10093,14 +9863,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRC-049",
     "name": "Hypex vs Draxes, Batalla Prehistorica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Huumica-Pirica",
@@ -10123,14 +9891,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRC-050",
     "name": "Zoadon, Filtracion",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Litica",
@@ -10153,14 +9919,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-051",
     "name": "Ariam, Vitalidad",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -10180,14 +9944,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-052",
     "name": "Maiz, multicolor",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "",
     "energy": "",
@@ -10207,12 +9969,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-053",
     "name": "Macit, Semilla Dorada",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Guardián",
     "energy": "Feral",
@@ -10235,14 +9997,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-054",
     "name": "Vesta Ignia, Flor de Fuego",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "",
     "energy": "",
@@ -10262,12 +10022,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-055",
     "name": "Hypex, Guia Jurasico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Huumica",
@@ -10290,14 +10050,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-056",
     "name": "Ketzz, Fuego del Resguardo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -10317,12 +10075,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-057",
     "name": "Nanuk, Ursupacion",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Kósmico",
     "energy": "Gelida",
@@ -10345,14 +10103,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-058",
     "name": "Enjambre Pirico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -10372,12 +10128,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-059",
     "name": "Erwin, Sopor Felino",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -10397,14 +10153,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-060",
     "name": "Ulmor, Tinta Cegadora",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -10424,14 +10178,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-061",
     "name": "Boras, Gigante Polar",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Kósmico",
     "energy": "Gelida",
@@ -10454,12 +10206,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-062",
     "name": "Marok, Destrucción Feral",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -10479,14 +10231,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-063",
     "name": "Tarus, Guardian del Abismo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Huumica",
@@ -10506,14 +10256,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-064A",
     "name": "Mizthe, Custodian of the Underworld",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Feral",
     "damage": 1,
@@ -10533,14 +10281,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRC-064B",
     "name": "Zaykan, Analisis",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Litica",
     "damage": 3,
@@ -10560,14 +10306,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-065",
     "name": "Ariam, Axoloespectro",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Espectro",
     "subtype": "",
     "energy": "",
@@ -10588,14 +10332,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRC-066",
     "name": "Mizthe, Custodian of the Underworld",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -10615,14 +10357,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRC-067",
     "name": "Ariam, Axoloespectro",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Espectro",
     "subtype": "",
     "energy": "",
@@ -10643,14 +10383,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRC-071",
     "name": "Naywa, Corazon Ardiente",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -10670,12 +10408,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-072",
     "name": "Zinawe, Vacío Etéreo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Titán",
     "energy": "Demotica",
@@ -10698,14 +10436,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-073",
     "name": "Enis, 4to Aniversario",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Gelida",
@@ -10725,14 +10461,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-086",
     "name": "Mixtla, Regreso",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "Resurrecto",
     "energy": "Chaaktica",
@@ -10755,14 +10489,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-091",
     "name": "Yakerr, Colmillos Electricos",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Chaaktica",
@@ -10782,14 +10514,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-092",
     "name": "Yakerr, Colmillos Electricos",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Chaaktica",
@@ -10809,14 +10539,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-095",
     "name": "Ariam, Desventaja",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -10836,12 +10564,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRC-096",
     "name": "Ariam, Desventaja",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -10861,14 +10589,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-103",
     "name": "Zaren, El Inicio del Viaje",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "subtype": "",
     "energy": "",
@@ -10888,14 +10614,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-104",
     "name": "Pica Pica, Comezón",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "Equipo-Ixim",
     "energy": "",
@@ -10918,14 +10642,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-105",
     "name": "Erwin, Sopor Felino",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Feral",
@@ -10945,14 +10667,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-106",
     "name": "Hierro",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rot",
     "subtype": "Equipo-Rot",
     "energy": "",
@@ -10975,14 +10695,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-107",
     "name": "Zaykan, Dominio Mineral",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -11002,14 +10720,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-108",
     "name": "Ceiba, Raices Cosmicas",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "Equipo-Ixim",
     "energy": "",
@@ -11032,14 +10748,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-109",
     "name": "Voracidad Natural",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "Equipo-Ixim",
     "energy": "",
@@ -11062,14 +10776,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-110",
     "name": "Zaykan, Dominio Vegetal",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Litica",
@@ -11089,14 +10801,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-111",
     "name": "La Cuspide",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "subtype": "",
     "energy": "",
@@ -11116,14 +10826,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "KPRC"
-    ]
+    "subset": "KPRC"
   },
   {
     "folio": "KPRC-115",
     "name": "Ariam, Alianza",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Pirica",
@@ -11143,9 +10851,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "KPRF-0001",
@@ -11157,7 +10863,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: El ataque de esta carta no puede ser negado o desviado.",
     "artist": "Chosen_Juan",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -11170,14 +10876,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRF-0002",
     "name": "Proliferacion",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Ixim",
     "subtype": "",
     "energy": "",
@@ -11197,14 +10901,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRF-0003",
     "name": "Ariam, Jugada Maestra",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Atlica",
@@ -11224,9 +10926,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KPRF-0004",
@@ -11238,7 +10938,7 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Esta carta puede atacar con doble de daño si ataca a la carta frente a ella.",
     "artist": "Aureo Oliva",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -11251,14 +10951,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "KSPC-001",
     "name": "Ariam, 1st Anniversary",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 2,
@@ -11279,9 +10977,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "LGRO-001",
@@ -14607,7 +14303,7 @@
   {
     "folio": "MLHRCN-001",
     "name": "Yogg, Oscuridad",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 2,
@@ -14630,14 +14326,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "MegaXP-01",
     "name": "Ariam, Jugada Maestra",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 2,
@@ -14658,14 +14352,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "NAVD-001",
     "name": "Ariam, Regalo Navideño",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica-Pirica",
     "damage": 1,
@@ -14685,14 +14377,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "NYPR-001",
     "name": "Fuego Nuevo",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "energy": "",
     "damage": 0,
@@ -14712,9 +14402,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "ODEM-001",
@@ -14726,7 +14414,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si un Adendei-Atlico es revelado en tu Zona Principal, esta carta se cura 2 puntos.",
     "artist": "edgaritual_re",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -14739,7 +14427,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "ODEM-002",
@@ -14751,7 +14439,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si esta carta es enviada a Extincion, cura 6 puntos a tu Protector.",
     "artist": "offWorldAngel",
-    "set": "KPRC",
+    "set": "Promos",
     "subtype": "",
     "rarity": "Super Rara",
     "rarity_variants": [],
@@ -14764,12 +14452,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-001",
     "name": "Enis, Descenso Glacial",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Gelida",
     "damage": 1,
@@ -14789,14 +14477,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-002",
     "name": "Naywa, Poder Morfeico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 1,
@@ -14816,14 +14502,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-003",
     "name": "Nanuk, Fiereza Kosmica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Gelida",
     "damage": 3,
@@ -14843,14 +14527,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-004",
     "name": "Inacio, Reinicio",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "energy": "",
     "damage": 0,
@@ -14870,14 +14552,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-005",
     "name": "Carga Arsenal",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rot",
     "energy": "",
     "damage": 0,
@@ -14897,14 +14577,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-006",
     "name": "Adasi, Amparo Vegetal",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Litica",
     "damage": 1,
@@ -14924,14 +14602,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-007",
     "name": "Aki, Quemadura",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 1,
@@ -14951,14 +14627,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-008",
     "name": "Maquemura, Desliz",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Litica",
     "damage": 2,
@@ -14978,14 +14652,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PASE-009",
     "name": "Uragg, Coloso del Terror",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 0,
@@ -15008,14 +14680,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PATREON-001",
     "name": "Shugg, Serpiente Voraz",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Feral",
     "damage": 2,
@@ -15038,14 +14708,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "PATREON-002",
     "name": "Kopit, Protector Celeste",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Litica",
     "damage": 2,
@@ -15068,14 +14736,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "PKMR-001",
     "name": "Terna Tiniebla",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Feral",
     "damage": 1,
@@ -15098,14 +14764,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PKMR-002",
     "name": "Jane, Sabotaje",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "energy": "",
     "damage": 0,
@@ -15126,14 +14790,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PKMR-003",
     "name": "La Cuspide",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "energy": "",
     "damage": 0,
@@ -15153,14 +14815,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PKMR-004",
     "name": "Jokokan, Guardian de la Corteza",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Litica",
     "damage": 4,
@@ -15183,14 +14843,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PKMR-005",
     "name": "Ariam, Balance",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 1,
@@ -15210,14 +14868,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PKMR-006",
     "name": "Sol y Luna",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "energy": "",
     "damage": 0,
@@ -15237,14 +14893,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PKMR-007",
     "name": "El Hundimiento de la Esperanza",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "energy": "",
     "damage": 0,
@@ -15264,14 +14918,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PKMR-008",
     "name": "Mizthe, Ancestral",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Feral",
     "damage": 2,
@@ -15294,14 +14946,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PKMR-009",
     "name": "Naywa, Poder Morfeico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 1,
@@ -15321,14 +14971,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRKD-2022-01",
     "name": "El Hundimiento de la Esperanza",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "energy": "",
     "damage": 0,
@@ -15348,14 +14996,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRKD-2022-02",
     "name": "Zaykan, Citadel",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 1,
@@ -15375,14 +15021,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRKD-2022-03",
     "name": "Zenam, Vigilancia",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Chaaktica",
     "damage": 2,
@@ -15402,14 +15046,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRKD-2022-04",
     "name": "Karus, Pinchazo Doble",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Chaaktica",
     "damage": 2,
@@ -15429,14 +15071,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRKD-2022-05",
     "name": "Templo Yokoa",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Bio",
     "energy": "",
     "damage": 0,
@@ -15456,14 +15096,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRKD-2022-06",
     "name": "Aki, Venas de Lava",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 2,
@@ -15483,14 +15121,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRKD-2022-07",
     "name": "Ambicion",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rot",
     "energy": "",
     "damage": 0,
@@ -15510,14 +15146,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRKD-2022-08",
     "name": "Boras, Poder Kosmico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Gelida",
     "damage": 2,
@@ -15540,14 +15174,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRT-2022-06",
     "name": "Zaykan, Luz Celeste",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 2,
@@ -15568,14 +15200,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PRT-2022-07",
     "name": "Xilan, Calma",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Huumica",
     "damage": 1,
@@ -15596,14 +15226,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "PromoSigned-001",
     "name": "Nok, Frio Magno",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "energy": "Gelida",
     "damage": 0,
@@ -15623,14 +15251,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Beta"
-    ]
+    "subset": "Beta"
   },
   {
     "folio": "RAGEK-01",
     "name": "Ilith, Canto Sagrado",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 2,
@@ -15653,9 +15279,7 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "RAMI-001",
@@ -17172,7 +16796,7 @@
   {
     "folio": "SNVL-001",
     "name": "Ariam, Dia del Amor y la Amistad",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica-Pirica",
     "damage": 1,
@@ -17192,14 +16816,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "SNVL-002",
     "name": "Ariam, Vinculo de Corazon",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica-Pirica",
     "damage": 1,
@@ -17219,9 +16841,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Conmemorativa"
-    ]
+    "subset": "Conmemorativas"
   },
   {
     "folio": "SRMR-001",
@@ -17462,7 +17082,7 @@
   {
     "folio": "TC24-001",
     "name": "Zaykan, Fractura",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Litica",
     "damage": 2,
@@ -17482,9 +17102,7 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TCDE-001",
@@ -25233,7 +24851,7 @@
   {
     "folio": "TDMR-KDM",
     "name": "Ariam, Modo Catrin",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 4,
@@ -25257,14 +24875,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TKD-2022-001",
     "name": "Enis, Contemplacion",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Gelida",
     "damage": 1,
@@ -25284,14 +24900,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TKD-2022-002",
     "name": "Xilan, Baculo de Poder",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Huumica",
     "damage": 1,
@@ -25311,14 +24925,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TKD-2022-003",
     "name": "Jane, Sabotaje",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Protector",
     "energy": "",
     "damage": 0,
@@ -25339,12 +24951,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": []
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TKD-2022-007",
     "name": "Navi Dequak",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 1,
@@ -25364,14 +24976,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TKD-2022-008",
     "name": "Nozi, Corona Marina",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Rava",
     "energy": "Atlica",
     "damage": 0,
@@ -25391,14 +25001,12 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TKD-2022-1ST",
     "name": "Ariam, Balance",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 1,
@@ -25418,14 +25026,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TKD-2022-2ND",
     "name": "Ariam, Balance",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 1,
@@ -25445,14 +25051,12 @@
     ],
     "is_full_art": true,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TOKEN-KS",
     "name": "Token",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Token",
     "energy": "",
     "damage": 0,
@@ -25472,9 +25076,7 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [
-      "Kickstarter/Patreon"
-    ]
+    "subset": "KS/Patreon"
   },
   {
     "folio": "TRWA-001",
@@ -28285,7 +27887,7 @@
   {
     "folio": "TalentLand-001",
     "name": "Ariam, Carga Pirica",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Pirica",
     "damage": 2,
@@ -28306,14 +27908,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "TheGathering-Mizthe",
     "name": "Mizthe, Ancestral",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Feral",
     "damage": 2,
@@ -28336,14 +27936,12 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "XPIX-001",
     "name": "Xilan, Baculo de Poder",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Huumica",
     "damage": 1,
@@ -28363,14 +27961,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "XPIX-002",
     "name": "Ariam, Balance",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Atlica",
     "damage": 1,
@@ -28390,14 +27986,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "XPIX-003",
     "name": "Kuyovi, Salto Electrico",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "energy": "Demotica",
     "damage": 2,
@@ -28417,14 +28011,12 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "GG-001",
     "name": "Karus, Pinchazo Doble [ENGLISH]",
-    "set": "KPRC",
+    "set": "Promos",
     "type": "Adendei",
     "subtype": "",
     "energy": "Chaaktica",
@@ -28444,9 +28036,7 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": [
-      "Evento-Otros"
-    ]
+    "subset": "Otros/Eventos"
   },
   {
     "folio": "FTEN-001",
