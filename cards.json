@@ -833,7 +833,9 @@
     ],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "CMFT-001",
@@ -1160,8 +1162,10 @@
       "Mike.rev_art"
     ],
     "is_full_art": false,
-    "is_alternative": false,
-    "categories": []
+    "is_alternative": true,
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "DMUE-001",
@@ -2265,7 +2269,7 @@
     "image": "images/EXPO-0001.webp",
     "artist": "Alan Mac & DesireOB",
     "rarity_variants": [],
-    "rarity": "Comun",
+    "rarity": "Super Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "",
@@ -2278,7 +2282,9 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": []
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "EXPO-0002",
@@ -2294,7 +2300,7 @@
     "image": "images/EXPO-0002.webp",
     "artist": "Edgardo Bautista",
     "rarity_variants": [],
-    "rarity": "Comun",
+    "rarity": "Super Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "",
@@ -2306,8 +2312,9 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "EXPO-0003",
@@ -2485,7 +2492,7 @@
     "image": "images/FAFT-001.webp",
     "artist": "Edgardo Bautista",
     "rarity_variants": [],
-    "rarity": "Comun",
+    "rarity": "Ultra Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "",
@@ -2494,8 +2501,7 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "categories": []
   },
   {
     "folio": "FAFT-002",
@@ -2511,7 +2517,7 @@
     "image": "images/FAFT-002.webp",
     "artist": "Rulo Valdes",
     "rarity_variants": [],
-    "rarity": "Comun",
+    "rarity": "Ultra Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "",
@@ -2539,7 +2545,7 @@
     "image": "images/FAFT-003.webp",
     "artist": "Alan Mac",
     "rarity_variants": [],
-    "rarity": "Comun",
+    "rarity": "Ultra Rara",
     "max_hp": 3,
     "cost_text": "Esta carta solo puede escalar una vez mientras esté en el campo por el efecto de esta Pasiva.",
     "lore_text": "",
@@ -2549,8 +2555,7 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "categories": []
   },
   {
     "folio": "FAFT-004",
@@ -2566,7 +2571,7 @@
     "image": "images/FAFT-004.webp",
     "artist": "Rulo Valdes",
     "rarity_variants": [],
-    "rarity": "Comun",
+    "rarity": "Ultra Rara",
     "cost_text": "Si esta carta es enviada a Extincion, daña 1 punto a todos los Adendei-Chaaktico en el campo.",
     "lore_text": "",
     "species": "",
@@ -2591,7 +2596,7 @@
     "image": "images/FAFT-005.webp",
     "artist": "Mike.rev_art & Fersko0n",
     "rarity_variants": [],
-    "rarity": "Comun",
+    "rarity": "Ultra Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "",
@@ -2617,7 +2622,7 @@
     "image": "images/FAFT-006.webp",
     "artist": "Mike.rev_art",
     "rarity_variants": [],
-    "rarity": "Comun",
+    "rarity": "Ultra Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "",
@@ -2625,7 +2630,7 @@
       "Mike.rev_art"
     ],
     "is_full_art": true,
-    "is_alternative": false,
+    "is_alternative": true,
     "categories": []
   },
   {
@@ -14617,8 +14622,9 @@
     ],
     "is_full_art": false,
     "is_alternative": true,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "MegaXP-01",
@@ -16613,7 +16619,7 @@
     "image": "images/RMFT-001.webp",
     "artist": "Mike Tn",
     "rarity_variants": [],
-    "rarity": "Rara",
+    "rarity": "Super Rara",
     "cost_text": "Esta carta debe ser enviada a Extincion para usar su Activa.",
     "lore_text": "Desde los confines de Xelbalán, sus dobles fallecidos eran convocados a caminar una vez más...",
     "species": "Therizinosaurus cheloniformis",
@@ -16641,7 +16647,7 @@
     "image": "images/RMFT-002.webp",
     "artist": "edgaritual_re",
     "rarity_variants": [],
-    "rarity": "Rara",
+    "rarity": "Super Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "Xoloitzcuintle",
@@ -16666,7 +16672,7 @@
     "image": "images/RMFT-003.webp",
     "artist": "Luindimas",
     "rarity_variants": [],
-    "rarity": "Rara",
+    "rarity": "Super Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "Ambystoma mexicanum",
@@ -17465,8 +17471,10 @@
       "varchi_design"
     ],
     "is_full_art": false,
-    "is_alternative": false,
-    "categories": []
+    "is_alternative": true,
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "TCDE-001",
@@ -25255,7 +25263,7 @@
     "effect_text": "Activa: Si la carta atacada no esta revelada, puedes revelarla y esa carta recibe 1 descanso.",
     "image": "images/TKD-2022-001.webp",
     "artist": "Edgardo Bautista",
-    "rarity": "Comun",
+    "rarity": "Secreta",
     "rarity_variants": [],
     "subtype": "",
     "cost_text": "",
@@ -25266,8 +25274,9 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "TKD-2022-002",
@@ -25281,7 +25290,7 @@
     "effect_text": "Activa: Si esta carta ataca, escala 1 pto. hasta tener 5 ptos. de ataque.",
     "image": "images/TKD-2022-002.webp",
     "artist": "varchi_design",
-    "rarity": "Comun",
+    "rarity": "Secreta",
     "rarity_variants": [],
     "subtype": "",
     "cost_text": "Si esta carta tiene 5 ptos. o más de ataque, se daña 2 ptos. antes de atacar.",
@@ -25292,8 +25301,9 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "TKD-2022-003",
@@ -25307,7 +25317,7 @@
     "effect_text": "Activa: Escoge un Adendei rival; ese Adendei no podra atacar hasta que este Protector este disponible. Este Protector se vincula solo con un Adendei en descanso.",
     "image": "images/TKD-2022-003.webp",
     "artist": "Mike.rev_art & Fersko0n",
-    "rarity": "Comun",
+    "rarity": "Secreta",
     "rarity_variants": [],
     "subtype": "",
     "cost_text": "",
@@ -25333,7 +25343,7 @@
     "effect_text": "Activa: Si esta carta ataca, se cura 1 punto. Pasiva: Si esta carta fue atacada, escala 1 punto.",
     "image": "images/TKD-2022-007.webp",
     "artist": "edgaritual_re",
-    "rarity": "Comun",
+    "rarity": "Secreta",
     "rarity_variants": [],
     "subtype": "",
     "cost_text": "",
@@ -25344,8 +25354,9 @@
     ],
     "is_full_art": true,
     "is_alternative": false,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "TKD-2022-008",
@@ -25359,7 +25370,7 @@
     "effect_text": "Aumenta 1 pto. de ataque a los Adendei-Átlíco mientras esta carta esté en campo. Si un Adendei-Átlíco aliado atacó, cura 1 pto. a un Adendei-Átlíco aliado.",
     "image": "images/TKD-2022-008.webp",
     "artist": "Noctuscreatures",
-    "rarity": "Ultra Rara",
+    "rarity": "Secreta",
     "rarity_variants": [],
     "subtype": "",
     "cost_text": "Si esta carta es enviada a Extinción, daña 1 pto. a todos los Adendei-Átlíco en campo.",
@@ -25368,9 +25379,11 @@
     "artists": [
       "Noctuscreatures"
     ],
-    "is_full_art": false,
+    "is_full_art": true,
     "is_alternative": false,
-    "categories": []
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "TKD-2022-1ST",
@@ -25384,7 +25397,7 @@
     "effect_text": "Activa: Si esta carta ataca, cura 1 punto a una carta aliada.",
     "image": "images/TKD-2022-1ST.webp",
     "artist": "cripticus",
-    "rarity": "Comun",
+    "rarity": "Secreta",
     "rarity_variants": [],
     "subtype": "",
     "cost_text": "",
@@ -25394,9 +25407,10 @@
       "cripticus"
     ],
     "is_full_art": true,
-    "is_alternative": false,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "is_alternative": true,
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "TKD-2022-2ND",
@@ -25410,7 +25424,7 @@
     "effect_text": "Activa: Si esta carta ataca, cura 1 punto a una carta aliada.",
     "image": "images/TKD-2022-2ND.webp",
     "artist": "cripticus",
-    "rarity": "Comun",
+    "rarity": "Secreta",
     "rarity_variants": [],
     "subtype": "",
     "cost_text": "",
@@ -25420,9 +25434,10 @@
       "cripticus"
     ],
     "is_full_art": true,
-    "is_alternative": false,
-    "categories": [],
-    "pending_base_rarity_validation": true
+    "is_alternative": true,
+    "categories": [
+      "Evento-Otros"
+    ]
   },
   {
     "folio": "TOKEN-KS",
