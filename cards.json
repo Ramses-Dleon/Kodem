@@ -34220,7 +34220,7 @@
   {
     "folio": "1LRM-001",
     "name": "Adendei",
-    "set": "1LRM",
+    "set": "IDRM",
     "type": "Carta de Lore",
     "subtype": "Glosario",
     "energy": "—",
@@ -34241,12 +34241,13 @@
     "artists": [],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "categories": [],
+    "subset": "Cartas de Lore"
   },
   {
     "folio": "1LRM-002",
     "name": "Ixim",
-    "set": "1LRM",
+    "set": "IDRM",
     "type": "Carta de Lore",
     "subtype": "Glosario",
     "energy": "—",
@@ -34267,12 +34268,13 @@
     "artists": [],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "categories": [],
+    "subset": "Cartas de Lore"
   },
   {
     "folio": "1LRM-003",
     "name": "Rot",
-    "set": "1LRM",
+    "set": "IDRM",
     "type": "Carta de Lore",
     "subtype": "Glosario",
     "energy": "—",
@@ -34293,6 +34295,7 @@
     "artists": [],
     "is_full_art": false,
     "is_alternative": false,
-    "categories": []
+    "categories": [],
+    "subset": "Cartas de Lore"
   }
 ]
