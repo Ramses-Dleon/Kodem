@@ -7021,14 +7021,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Los Adendei-Feral dañan 1 punto adicional en el turno en que son revelados.",
     "image": "images/IDRMG-012.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Alguna vez considerada cuna del sol, la luna y hogar de dioses; este lugar aún guarda magia.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -7046,7 +7046,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si un Adendei es colocado en el campo mientras esta carta esta revelada, ese Adendei no puede ser atacado en el siguiente turno.",
     "image": "images/IDRMG-013.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
@@ -7056,7 +7056,7 @@
       "Guardián"
     ],
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -7368,14 +7368,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si esta carta fue atacada, daña 1 punto a una carta rival.",
     "image": "images/IDRMP-003.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Silencioso amante de los secretos de la existencia.",
     "species": "Cyclura lewisi",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -7547,14 +7547,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Al final de cada turno puedes dañar 1 punto a todos los Adendei equipados.",
     "image": "images/IDRMP-010.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Vigilante desde La Cúspide, nadie escapa de los ojos del lagarto.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -8115,14 +8115,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Al final de cada turno puedes dañar 1 punto a todos los Adendei equipados.",
     "image": "images/ISPMR-003.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Super Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": true,
     "is_alternative": false,
@@ -8196,14 +8196,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Los Adendei-Feral dañan 1 punto adicional en el turno en que son revelados.",
     "image": "images/ISPMR-006.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Super Rara",
     "cost_text": "",
     "lore_text": "",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": true,
     "is_alternative": false,
@@ -9660,14 +9660,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Los Adendei-Feral dañan 1 punto adicional en el turno en que son revelados.",
     "image": "images/KPRC-041.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Alguna vez considerada cuna del sol, la luna y hogar de dioses; este lugar aún guarda magia.",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": true,
@@ -13071,14 +13071,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Las cartas rivales no pueden atacar a la carta frente a ellas.",
     "image": "images/LGRO-051.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Para lograr una afinidad a nivel global, se requería de los medios más inmersivos que la humanidad haya conocido.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -13177,14 +13177,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Daña 6 ptos. a un Adendei rival.",
     "image": "images/LGRO-055.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "Envía esta carta y una carta aliada a Extinción para usar su Pasiva. Solo puedes utilizar este efecto una vez por juego.",
     "lore_text": "Una terrible celebración del miedo instauró como perdedores a ambos bandos.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -13308,14 +13308,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si esta carta es enviada a Extincion, puedes cambiar al Protector aliado, por un Protector suplente.",
     "image": "images/LGRO-060.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Contemplad el amanecer de un nuevo sol.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -14803,7 +14803,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Al final de cada turno puedes dañar 1 punto a todos los Adendei equipados.",
     "image": "images/PKMR-003.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity": "Comun",
     "rarity_variants": [],
     "subtype": "",
@@ -14811,7 +14811,7 @@
     "lore_text": "High on top, no one escapes the watchful lizard's eyes.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -14881,7 +14881,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Los Adendei-Feral dañan 1 punto adicional en el turno en que son revelados.",
     "image": "images/PKMR-006.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity": "Comun",
     "rarity_variants": [],
     "subtype": "",
@@ -14889,7 +14889,7 @@
     "lore_text": "Once considered the cradle of the sun and the moon and the home of gods, this place still holds magic.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -15084,7 +15084,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si 1 Protector es vinculado, daña 1 punto a 1 carta rival.",
     "image": "images/PRKD-2022-05.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity": "Comun",
     "rarity_variants": [],
     "subtype": "",
@@ -15092,7 +15092,7 @@
     "lore_text": "",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -16780,14 +16780,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Al final de cada turno puedes dañar 1 pto. a todos los Adendei equipados.",
     "image": "images/RMR-018.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": "",
     "rarity": "Rara",
     "cost_text": "",
     "lore_text": "Vigilante desde La Cúspide, nadie escapa de los ojos del lagarto.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -17365,14 +17365,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Selecciona una carta aliada y una carta rival. Las cartas seleccionadas no podrán atacar hasta el final de tu siguiente turno.",
     "image": "images/TCDE-010.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "Si usas esta Pasiva tu Protector recibe 1 descanso. Sólo puedes usar esta Pasiva mientras tu Protector esté disponible.",
     "lore_text": "",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -17658,14 +17658,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Mientras tengas un Adendei Titán en tu Zona Principal, los ataques de los Adendei Titanes no pueden ser negados.",
     "image": "images/TCDE-021.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "Si no tienes ningún Adendei Titan revelado en tu Zona Principal, envía esta carta a Zona de Extinción.",
     "lore_text": "",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -18393,14 +18393,14 @@
     "effect_type": "Activa-Rápida",
     "effect_text": "Activa-Rápida: Todas las cartas rivales reciben 1 descanso.",
     "image": "images/TCOO-005S.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Super Rara",
     "cost_text": "Envía la carta equipada a Extinción y regresa este Rot a la Zona de Equipo para usar este efecto. Tu Protector debe estar disponible para usar este efecto y recibe 3 descansos en Fin de Turno.",
     "lore_text": "",
     "species": "Quetzalcoatlus",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -18870,14 +18870,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Ninguna carta en el campo puede recibir 5 o mas puntos de daño por ataque o efecto en un solo turno.",
     "image": "images/TCOO-011.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "En estas tierras florece la vida eterna; el corazón del mundo.",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -19466,14 +19466,14 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Si hay 1 Adendei-Atlico o Adendei Abisal en el campo; cura 1 punto hasta a 3 Adendei aliados y daña 1 punto a 1 Adendei rival por cada Adendei aliado curado por este efecto.",
     "image": "images/TCOO-019R.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Rara",
     "cost_text": "",
     "lore_text": "Se trataba de un Rot con un núcleo hirviente que con sus saltos, convertía el magma en lava.",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -20647,14 +20647,14 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Si hay 1 Adendei-Atlico o Adendei Abisal en el campo; cura 1 punto hasta a 3 Adendei aliados y daña 1 punto a 1 Adendei rival por cada Adendei aliado curado por este efecto.",
     "image": "images/TCOO-058.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -20922,14 +20922,14 @@
     "effect_type": "Activa-Rápida",
     "effect_text": "Activa-Rápida: Todas las cartas rivales reciben 1 descanso.",
     "image": "images/TCOO-069.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "Envía la carta equipada a Extinción y regresa este Rot a la Zona de Equipo para usar este efecto. Tu Protector debe estar disponible para usar este efecto y recibe 3 descansos en Fin de Turno.",
     "lore_text": "",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -21913,14 +21913,14 @@
     "effect_type": "Activa-Rápida",
     "effect_text": "Activa-Rápida: Todas las cartas rivales reciben 1 descanso.",
     "image": "images/TCOO-005S.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Super Rara",
     "cost_text": "Envía la carta equipada a Extinción y regresa este Rot a la Zona de Equipo para usar este efecto. Tu Protector debe estar disponible para usar este efecto y recibe 3 descansos en Fin de Turno.",
     "lore_text": "",
     "species": "Quetzalcoatlus",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -22390,14 +22390,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Ninguna carta en el campo puede recibir 5 o mas puntos de daño por ataque o efecto en un solo turno.",
     "image": "images/TCOO-011.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "En estas tierras florece la vida eterna; el corazón del mundo.",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -22986,14 +22986,14 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Si hay 1 Adendei-Atlico o Adendei Abisal en el campo; cura 1 punto hasta a 3 Adendei aliados y daña 1 punto a 1 Adendei rival por cada Adendei aliado curado por este efecto.",
     "image": "images/TCOO-019R.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Rara",
     "cost_text": "",
     "lore_text": "Se trataba de un Rot con un núcleo hirviente que con sus saltos, convertía el magma en lava.",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -24167,14 +24167,14 @@
     "effect_type": "Activa",
     "effect_text": "Activa: Si hay 1 Adendei-Atlico o Adendei Abisal en el campo; cura 1 punto hasta a 3 Adendei aliados y daña 1 punto a 1 Adendei rival por cada Adendei aliado curado por este efecto.",
     "image": "images/TCOO-058.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -24442,14 +24442,14 @@
     "effect_type": "Activa-Rápida",
     "effect_text": "Activa-Rápida: Todas las cartas rivales reciben 1 descanso.",
     "image": "images/TCOO-069.webp",
-    "artist": "alexrv.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "Envía la carta equipada a Extinción y regresa este Rot a la Zona de Equipo para usar este efecto. Tu Protector debe estar disponible para usar este efecto y recibe 3 descansos en Fin de Turno.",
     "lore_text": "",
     "species": "",
     "artists": [
-      "alexrv.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -27170,14 +27170,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Las cartas rivales no pueden atacar a la carta frente a ellas.",
     "image": "images/LGRO-051.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Para lograr una afinidad a nivel global, se requería de los medios más inmersivos que la humanidad haya conocido.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -27276,14 +27276,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Daña 6 ptos. a un Adendei rival.",
     "image": "images/LGRO-055.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "Envía esta carta y una carta aliada a Extinción para usar su Pasiva. Solo puedes utilizar este efecto una vez por juego.",
     "lore_text": "Una terrible celebración del miedo instauró como perdedores a ambos bandos.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -27407,14 +27407,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si esta carta es enviada a Extincion, puedes cambiar al Protector aliado, por un Protector suplente.",
     "image": "images/LGRO-060.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Contemplad el amanecer de un nuevo sol.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -32501,14 +32501,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Los Adendei-Feral dañan 1 punto adicional en el turno en que son revelados.",
     "image": "images/IDRMG-012.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Alguna vez considerada cuna del sol, la luna y hogar de dioses; este lugar aún guarda magia.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -32526,7 +32526,7 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si un Adendei es colocado en el campo mientras esta carta esta revelada, ese Adendei no puede ser atacado en el siguiente turno.",
     "image": "images/IDRMG-013.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
@@ -32536,7 +32536,7 @@
       "Guardián"
     ],
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -32848,14 +32848,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Si esta carta fue atacada, daña 1 punto a una carta rival.",
     "image": "images/IDRMP-003.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Silencioso amante de los secretos de la existencia.",
     "species": "Cyclura lewisi",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -33027,14 +33027,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Pasiva: Al final de cada turno puedes dañar 1 punto a todos los Adendei equipados.",
     "image": "images/IDRMP-010.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": [],
     "rarity": "Comun",
     "cost_text": "",
     "lore_text": "Vigilante desde La Cúspide, nadie escapa de los ojos del lagarto.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
@@ -33818,14 +33818,14 @@
     "effect_type": "Pasiva",
     "effect_text": "Al final de cada turno puedes dañar 1 pto. a todos los Adendei equipados.",
     "image": "images/RMR-018.webp",
-    "artist": "capuccino.arts",
+    "artist": "vvizzor.artist",
     "rarity_variants": "",
     "rarity": "Rara",
     "cost_text": "",
     "lore_text": "Vigilante desde La Cúspide, nadie escapa de los ojos del lagarto.",
     "species": "",
     "artists": [
-      "capuccino.arts"
+      "vvizzor.artist"
     ],
     "is_full_art": false,
     "is_alternative": false,
