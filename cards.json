@@ -15249,8 +15249,8 @@
     "artists": [
       "edgaritual_re"
     ],
-    "is_full_art": false,
-    "is_alternative": true,
+    "is_full_art": true,
+    "is_alternative": false,
     "subset": "Beta"
   },
   {
