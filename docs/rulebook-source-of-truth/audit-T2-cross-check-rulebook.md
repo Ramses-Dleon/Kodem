@@ -257,7 +257,7 @@ Términos problemáticos por carta (⚠️ sin definición formal; 🚩 ausente 
 - **`EXPN-001` — Expulsion de Energia I.C.A.R.O.** _(Rot)_
   - Efecto: _"Activa: Si la carta equipada ataca, podrá dañar adicionalmente a una carta rival con el mismo daño que la carta equipada"_
   - ⚠️ Equipar / Desequipar
-- **`EXPO-0003` — Kuhna, Resguardo** _(Adendei, Huumica)_
+- **`EXPO-0003` — Kunha, Resguardo** _(Adendei, Huumica)_
   - Efecto: _"Pasiva: Si un Adendei es equipado con un Ixim o Rot boca arriba, cura 1 punto a ese Adendei."_
   - ⚠️ Equipar / Desequipar, Húumica (energía)
 - **`TCEO-052` — Pyrodon, Aura Pirica [ENGLISH]** _(Adendei/Kósmico, Pirica)_
