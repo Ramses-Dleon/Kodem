@@ -4675,13 +4675,53 @@ Un Espectro puede entrar a Zona Principal sin poseer y atacar normalmente. El co
   - La posesión es la forma canon de vivificación con sacrificio acoplado.
   - Otros efectos tipo "Saca X de Extinción" (Ariam Resurrección, Mizthe Arconte, Therz Guardián) usan la misma operación atómica sin la cláusula de sacrificio.
 
-### Aspectos abiertos (escalar en próxima sesión)
+### Aspectos abiertos — RESUELTOS por Ramses (2026-06-11)
 
-1. **Reparto del doble daño del Espectro sin poseer:** ¿elección libre del jugador o automático? El engine actual decide solo (aliado más débil primero), lo cual puede o no ser la intención de diseño. Si es elección libre, hay que crear un `pending_choice` y exponerlo en la UI.
+**1. Reparto del doble daño del Espectro sin poseer — RESUELTO.**
 
-2. **Espectro sin poseer ataca al Protector:** el ruling habla de "daño al oponente" — ¿incluye ataques directos al Protector con el mismo costo doble? (Sentido común: sí, pero queda registrado para confirmar.)
+> *"el jugador debe elegir a quién hacer daño"*
 
-3. **Espectro sin poseer recibe boosters de daño:** si una pasiva escala el daño del Espectro (Zona Feral ×2, Tekei facing, etc.), ¿el costo se calcula sobre el daño **base** o el daño **final** después del multiplicador? Hoy el código lo calcula antes de los multiplicadores (sobre `damage` base post-Naywa), lo cual probablemente es incorrecto.
+El jugador atacante decide libremente cómo distribuir el daño doble entre sus Adendei/Rava aliados en Zona Principal. El engine debe exponer un `pending_choice` con el monto total a repartir (= 2 × daño al rival) y aceptar como input un mapa `{aliado_pos: monto}` cuya suma cumpla con el total. La distribución automática actual (más débil primero) es **incorrecta** y debe eliminarse.
+
+*Implicaciones para la UI:* tras declarar un ataque con Espectro sin poseer, antes de aplicar el daño al rival, mostrar al jugador un diálogo de reparto con la lista de aliados válidos y la cantidad pendiente. Validar que la suma de asignaciones = 2 × daño-saliente. Si un aliado no tiene HP suficiente para absorber lo que se le asigna, el sobrante NO se redistribuye automáticamente — el jugador debe reasignar.
+
+*Caso límite:* si el total a repartir excede la suma de HP de aliados, el ataque no puede declararse (consistente con D49).
+
+**2. Espectro sin poseer ataca al Protector rival — RESUELTO.**
+
+> *"no puede atacar protector rival, sólo adendeis tokens o ravas en zona principal"*
+
+Un Espectro sin poseer **NO puede atacar al Protector rival**. Objetivos válidos de su ataque: Adendei, Token o Rava en Zona Principal del rival. El handler debe excluir `target_pos='protector'` de las acciones legales cuando el atacante es Espectro sin `possessed_folio`.
+
+*Consistencia:* esto es una restricción diferenciada del Espectro sin poseer respecto al Espectro poseyendo, que sí puede atacar al Protector (porque opera con el cuerpo del Adendei poseído, no como Espectro "puro").
+
+*Diferenciación vs Adendei normal:* la mayoría de Adendei tampoco pueden atacar Protector, pero algunos sí (efecto `can_attack_protector`). Para Espectros sin poseer, la restricción es **dura y no negociable** — ningún efecto puede habilitarlo (no existen efectos que se lo permitan al Espectro sin poseído).
+
+**3. Espectro sin poseer y energía — RESUELTO.**
+
+> *"el espectro sin poseer no posee energía"*
+
+Un Espectro sin `possessed_folio` tiene `energy=''` (sin energía). Esto significa:
+
+- Es **inmune** a efectos filtrados por energía específica (ej. "haz X daño a todos los Adendei Líticos" no lo afecta).
+- **NO puede ser objetivo** de efectos que requieran energía específica del target (ej. "vivifica un Adendei Pírico de Extinción" no aplica a un Espectro sin poseer en el campo).
+- **NO se beneficia** de buffs por energía (ej. "+1 daño a Adendei Ethéreos").
+- Cuando posee, **hereda dinámicamente** la energía del poseído (D22 v3 BUG-D-03 / engine.py:3957). Al perder posesión (muerte del poseído o pase a sin-poseído), vuelve a `energy=''`.
+
+*Estado actual del engine:* correcto (un solo punto de escritura: `espectro.energy = target_card.energy` al poseer). No hay fallback ni asignación por defecto que viole este ruling.
+
+*Tests a añadir:* verificar que tras `unpossess` (futuro) o muerte del poseído (D34), el Espectro — si sobrevive — vuelve a `energy=''`. Hoy el flujo siempre lleva al Espectro a Extinción con el poseído, así que el caso podría no ser alcanzable; pendiente confirmar si existe alguna mecánica que rompa la posesión sin matar al Espectro.
+
+### Implementación requerida (post-D52 cierre completo)
+
+Tras estos 3 rulings, el handler de ataque del Espectro sin poseer debe:
+
+1. **Rechazar `target_pos='protector'`** en `get_legal_actions` cuando atacante es Espectro sin `possessed_folio`.
+2. **Exponer `pending_choice`** para el reparto del costo doble en aliados (sin distribución automática).
+3. **Calcular el costo sobre el daño FINAL** (post-multiplicadores). Aclaración derivada: si el Espectro inflige N de daño efectivo al rival, el costo es 2×N en aliados, sin importar cómo se compuso ese N. Hoy el engine lo calcula sobre `damage` base post-Naywa, ANTES de Zona Feral, Tekei facing, dmg_bonus, etc. Esto es **incorrecto** — debe moverse al final del pipeline de cálculo de daño, justo antes de aplicarlo al objetivo.
+   - *Caso de prueba:* Espectro inflige 6 base + Zona Feral ×2 → 12 al rival. Costo en aliados: 24 (no 12).
+
+*Resolución del punto 3:* no se solicitó explícitamente en este ruling, pero D52 inicial ya lo dejó marcado como incorrecto. Lo escalo como derivación lógica: "el daño que haga al contrincante" (texto de Ramses) significa el daño que efectivamente llega, no el daño base.
 
 ### Pendiente v5.2
 
