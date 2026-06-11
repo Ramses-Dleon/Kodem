@@ -4606,3 +4606,94 @@ Cuando existan múltiples variantes de un mismo Espectro compartiendo requisito 
 | D37 v2 | ruling-carta | juez/Ambir | v2 (extensión nueva) |
 
 **7 rulings consolidados en esta sesión. Ambir como autoridad oficial en todos.**
+
+---
+
+## D52 — Posesión: confirmación del modelo D21 + equipos del sacrificado + Espectro atacante sin poseer
+
+**Fecha:** 2026-06-11
+**Status:** ✅ RESUELTA por Ramses (autor)
+**Origen:** Auditoría Fable 5 / engine-audit-pase1-2026-06-11.md — bug adyacente al P0-001.
+
+### Contexto
+
+La auditoría al game engine encontró que la implementación del handler `possess` contradecía a D21 y D34. El código trataba al Adendei aliado **sacrificado** como si fuera el mismo objeto que el Adendei **poseído**, condenándolos a una sola variable (`possessed_folio == target.folio` del sacrificio). Esto causaba que al morir el Espectro la misma carta apareciera duplicada en Extinción.
+
+### Ruling verbatim de Ramses
+
+> *"duda 1: Sale de extinción.*
+> *duda 2: es correcto, para poseer una adendei (o rava) de extinción, debes sacrificar OTRO que esté en zona principal. Entonces, mandas 1 adendei a extinción, y sacas 1 de extinción que posee el espectro y se coloca debajo de el.*
+> *duda 3: si sacrificas a un adendei equipado, el equipo también se va a extinción."*
+>
+> *"complemento: cuando un espectro entra al campo en zona principal, no tiene que poseer. De hecho puede quedarse ahí y hacer daño. PERO el daño que haga al contrincante, debe duplicarse y repartirse entre los adendei/rava aliados. Es decir, si pongo un espectro en el campo, sin poseer (solito), y decido que ataque con 6 de daño al oponente, debo repartir el doble (12 puntos de daño) entre mis rava y adendeis aliados."*
+
+### Ruling formal — consolidación del modelo D21
+
+**1. El Adendei poseído viene SIEMPRE de Extinción.**
+Cuando un Espectro posee, el objetivo es una carta específica (según su Requisito) que ya está en Extinción. Esa carta **sale** de Extinción y se coloca físicamente debajo del Espectro en Zona Principal.
+
+**2. El sacrificio es una carta SEPARADA, aliada y en Zona Principal.**
+Para que la posesión suceda, el jugador debe **sacrificar** un Adendei (o Rava) aliado distinto, en su Zona Principal. Ese aliado sacrificado **entra** a Extinción.
+
+**3. La operación es atómica.**
+El sacrificio (entrada a Extinción) y la vivificación del poseído (salida de Extinción) ocurren en una sola acción. El conteo neto en Extinción permanece igual: 1 carta entra, 1 carta sale.
+
+**4. Equipos del Adendei sacrificado: van a Extinción con él.**
+Si el aliado sacrificado tiene Equipos encima, esos Equipos viajan a Extinción junto con él (no se transfieren al Espectro, no se descartan en limbo). Cierra el ruling-gap del P0-001.
+
+**5. Equipos del Adendei poseído: permanecen con él.**
+Si el Adendei que sale de Extinción había llegado allí con equipos, esos equipos están con él al ser poseído (el Espectro hereda Daño/Descanso/Costo/Energía/Efecto del poseído — D22 v3 — y los equipos del poseído siguen vinculados a la carta física que vive bajo el Espectro). Al morir el Espectro (D34), ambas cartas y sus equipos van a Extinción.
+
+**6. Espectro atacante sin poseer — costo doble repartido en aliados.**
+Un Espectro puede entrar a Zona Principal sin poseer y atacar normalmente. El coste de ese ataque es **doble del daño que inflige al rival, distribuido como daño real entre los Adendei/Rava aliados en Zona Principal del propio jugador**. Ejemplo: el Espectro inflige 6 de daño al rival → los aliados reciben 12 de daño repartido.
+
+  - El reparto NO golpea al propio Espectro (es coste pagado por la "comunidad" aliada).
+  - Si no hay aliados suficientes para absorber el coste completo, el ataque ni se declara (D49 aplica).
+  - **PENDIENTE de decisión de Ramses (ver §Aspectos abiertos abajo):** ¿quién decide el reparto? ¿el jugador atacante elige libremente, o es automático (ej. del aliado más débil al más fuerte)? El código actual lo hace automático (debilita primero al más débil).
+
+### Implicaciones para el engine (no-bloqueante, tracking)
+
+- **Refactor del handler `possess` requerido:**
+  - El `Action(type='possess')` debe llevar **dos** referencias: la carta a sacrificar (en Zona Principal) y la carta a poseer (en Extinción).
+  - `get_legal_actions` debe ofrecer tuplas `(espectro_pos, allied_pos_to_sacrifice, target_folio_in_extinction)` para cada combinación válida que cumpla el Requisito del Espectro.
+  - La lógica actual ofrece solo `(espectro_pos, allied_pos)` y trata ese aliado como objeto de posesión, lo que es incorrecto.
+
+- **Conservación de invariantes:**
+  - I3 (conservación de cartas) debe respetar el flujo: -1 carta del field (sacrificado) +1 carta a extinction (sacrificado), -1 carta de extinction (poseído) +1 carta al field (bajo el Espectro). Neto: 0 cambio total.
+  - El conteo de Extinción no sube por una posesión normal (sube en +0). Esto recalibra la velocidad real de las partidas con Espectros respecto al modelo actual.
+
+- **D34 al morir el Espectro:**
+  - Cuando el Espectro muere, AMBAS cartas (Espectro + poseído) van a Extinción. Eso sí sube el tracker en +2.
+  - Hoy el engine ya hace esto bien para el poseído (KOD-034), pero como el poseído nunca salió de Extinción, queda duplicado. Tras el refactor D52 esto se resuelve naturalmente.
+
+- **Composición con D37 (Tlahuelpuchi):**
+  - Tlahuelpuchi elimina el sacrificio. La vivificación del poseído desde Extinción sigue ocurriendo normalmente.
+  - Sin sacrificio, el conteo neto en Extinción sí baja en -1 al poseer (sale carta, no entra otra). Eso es coherente con la ventaja táctica de Tlahuelpuchi.
+
+- **Composición con D21 "vivificar":**
+  - Confirma que toda mecánica que **saca cartas de Extinción al campo** es vivificación.
+  - La posesión es la forma canon de vivificación con sacrificio acoplado.
+  - Otros efectos tipo "Saca X de Extinción" (Ariam Resurrección, Mizthe Arconte, Therz Guardián) usan la misma operación atómica sin la cláusula de sacrificio.
+
+### Aspectos abiertos (escalar en próxima sesión)
+
+1. **Reparto del doble daño del Espectro sin poseer:** ¿elección libre del jugador o automático? El engine actual decide solo (aliado más débil primero), lo cual puede o no ser la intención de diseño. Si es elección libre, hay que crear un `pending_choice` y exponerlo en la UI.
+
+2. **Espectro sin poseer ataca al Protector:** el ruling habla de "daño al oponente" — ¿incluye ataques directos al Protector con el mismo costo doble? (Sentido común: sí, pero queda registrado para confirmar.)
+
+3. **Espectro sin poseer recibe boosters de daño:** si una pasiva escala el daño del Espectro (Zona Feral ×2, Tekei facing, etc.), ¿el costo se calcula sobre el daño **base** o el daño **final** después del multiplicador? Hoy el código lo calcula antes de los multiplicadores (sobre `damage` base post-Naywa), lo cual probablemente es incorrecto.
+
+### Pendiente v5.2
+
+- §3.7 Espectros: incorporar el modelo D52 como definición canon de la mecánica de posesión.
+- Tabla visual: flujo de cartas en posesión (campo → extinción para sacrificado; extinción → campo bajo Espectro para poseído).
+- Aclaración: "Espectro sin poseer" no es un caso patológico, es una jugada válida con costo definido.
+
+### Tracking
+
+- **Bug abierto en engine:** `tests/regression/test_p0_001_possess_equip_no_duplication.py::test_p0_001_adjacent_no_duplicate_possessed_in_extinction` (xfail strict) — falla mientras el modelo D52 no esté implementado.
+- **Issue para refactor:** ver próximo ciclo de auditoría (Pase 2/3 Fable 5).
+- **Ruling-gap del P0-001 cerrado:** Equipos del sacrificado van a Extinción con él. **El fix actual (PR #6) debe corregirse**: el path normal del handler `possess` sí debe mandar los equips del sacrificado a Extinción. (El fix dejó los equips solo en el Espectro — incorrecto vs D52.)
+
+---
+
